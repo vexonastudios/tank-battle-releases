@@ -1,0 +1,11 @@
+Downtown City MegaKit by Quaternius
+Source: https://quaternius.com/packs/downtowncitymegakit.html
+Download: https://quaternius.itch.io/downtown-city-megakit
+
+License: Creative Commons Zero v1.0 Universal (CC0 1.0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The original geometry and authored color textures are used. This curated game
+subset omits the large normal/ORM texture payload and uses neutral 2x2 fallback
+images for those unused glTF image entries. Materials remain matte and retain
+their original base-color and window-interior artwork.
